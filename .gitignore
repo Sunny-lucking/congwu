@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dataset/
+training/raw/
+training/features.json
+training/manifest.json
+.workbuddy/
+*.log
+.DS_Store
