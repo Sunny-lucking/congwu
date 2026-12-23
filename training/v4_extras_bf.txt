@@ -1,0 +1,12 @@
+== base only: P=440 dist=[127, 92, 221] maj=0.502
+   LOSO base-test  acc=0.5886 bacc=0.5472 f1=0.5433 cm=[72, 29, 26, 42, 36, 14, 36, 34, 151]
+   rep10: [0.5955 0.5466 0.5431] ± [0.0104 0.0037 0.0041]
+== base + B/F extras only: P=475 dist=[147, 107, 221] maj=0.465
+   LOSO base-test  acc=0.5682 bacc=0.5269 f1=0.5237 cm=[66, 35, 26, 41, 36, 15, 40, 33, 148]
+   LOSO extra-test acc=0.5143 bacc=0.5167 f1=0.3681
+   rep10: [0.5444 0.5134 0.5126] ± [0.0019 0.004  0.0032]
+== base + B/F + extra cats small(all): P=591 dist=[147, 107, 337] maj=0.570
+   LOSO base-test  acc=0.5591 bacc=0.5077 f1=0.5065 cm=[58, 38, 31, 40, 34, 18, 32, 35, 154]
+   LOSO extra-test acc=0.6424 bacc=0.5301 f1=0.4735
+   rep10: [0.6195 0.557  0.5505] ± [0.0054 0.0108 0.0102]
+done 80 s

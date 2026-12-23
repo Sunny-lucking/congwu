@@ -7,3 +7,4 @@ training/manifest.json
 .workbuddy/
 *.log
 .DS_Store
+training/catsound_wav/

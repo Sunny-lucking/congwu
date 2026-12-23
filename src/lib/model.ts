@@ -1,11 +1,15 @@
 import modelData from '../model.json'
-import { extractModelFeatures, MODEL_FEATURES } from './analyzer.ts'
+import { CONTEXT_FEATURES, extractContextFeatures } from './contextFeatures.ts'
 import type { Interpretation, IntentKey } from './analyzer.ts'
+
+/** 紧凑树节点：内部节点 [特征下标, 阈值, 左子树, 右子树]；叶节点 [-1, p0, p1, p2]。 */
+type ForestNode = number[]
 
 type Params =
   | { type: 'logreg'; mean: number[]; scale: number[]; coef: number[][]; intercept: number[] }
   | { type: 'svc_rbf'; mean: number[]; scale: number[]; gamma: number; supportVectors: number[][]; dualCoef: number[][]; intercept: number[] }
   | { type: 'trees'; nClasses: number; trees: TreeNode[] }
+  | { type: 'forest'; nClasses: number; mean?: number[]; scale?: number[]; trees: ForestNode[] }
 
 interface TreeNode {
   leaf?: number
@@ -60,8 +64,17 @@ const CONTEXT_TO_INTENT: Record<string, IntentKey> = {
 
 function standardize(v: number[]): number[] {
   const p = model.params
-  if (p.type === 'trees') return v
+  if (p.type === 'trees' || p.type === 'forest') return v
   return v.map((x, i) => (x - p.mean[i]) / (p.scale[i] || 1))
+}
+
+/** 个性化近邻的距离度量：按训练集均值/标准差缩放（森林模型自身用原始特征）。 */
+function normalizeForDistance(v: number[]): number[] {
+  const p = model.params
+  if (p.type === 'forest' && p.mean && p.scale) {
+    return v.map((x, i) => (x - p.mean![i]) / (p.scale![i] || 1))
+  }
+  return standardize(v)
 }
 
 function softmax(logits: number[]): number[] {
@@ -75,6 +88,18 @@ function softmax(logits: number[]): number[] {
 export function predictContext(vector: number[]): number[] {
   const v = standardize(vector)
   const p = model.params
+  if (p.type === 'forest') {
+    const votes = new Array(p.nClasses).fill(0)
+    for (const tree of p.trees) {
+      let node: ForestNode = tree
+      while (node[0] >= 0) {
+        node = (v[node[0]] <= node[1] ? node[2] : node[3]) as unknown as ForestNode
+      }
+      for (let c = 0; c < p.nClasses; c++) votes[c] += node[c + 1] ?? 0
+    }
+    const sum = votes.reduce((a, b) => a + b, 0) || 1
+    return votes.map(x => x / sum)
+  }
   if (p.type === 'logreg') {
     const logits = p.coef.map((row, c) => row.reduce((s, w, i) => s + w * v[i], p.intercept[c]))
     return softmax(logits)
@@ -105,7 +130,7 @@ export function predictContext(vector: number[]): number[] {
 
 /* ------------------------------------------------------- personalization */
 
-const PERSONAL_KEY = 'meow.personal.v2'
+const PERSONAL_KEY = 'meow.personal.v3'
 
 export interface PersonalSample {
   vector: number[]
@@ -118,7 +143,7 @@ export function loadPersonal(): PersonalSample[] {
     const raw = localStorage.getItem(PERSONAL_KEY)
     if (!raw) return []
     const arr = JSON.parse(raw)
-    return Array.isArray(arr) ? arr.filter(s => s && Array.isArray(s.vector) && s.vector.length === MODEL_FEATURES.length && typeof s.label === 'string') : []
+    return Array.isArray(arr) ? arr.filter(s => s && Array.isArray(s.vector) && s.vector.length === CONTEXT_FEATURES.length && typeof s.label === 'string') : []
   } catch {
     return []
   }
@@ -143,11 +168,11 @@ export function clearPersonal(): void {
 /** 个性化近邻：基于用户标注的样本，返回 3 类情境概率；样本不足时返回 null。 */
 export function predictPersonal(vector: number[], samples: PersonalSample[]): number[] | null {
   if (samples.length < 2) return null
-  const v = standardize(vector)
+  const v = normalizeForDistance(vector)
   const scores = model.classes.map(() => 0)
   let weights = 0
   for (const s of samples) {
-    const sv = standardize(s.vector)
+    const sv = normalizeForDistance(s.vector)
     let dist = 0
     for (let i = 0; i < v.length; i++) dist += (v[i] - sv[i]) ** 2
     const w = 1 / (1 + dist / v.length)
@@ -194,7 +219,7 @@ function intentLabel(k: IntentKey): string { return LABELS[k] ?? k }
 
 /** 录音后提取模型向量（失败返回 null）。 */
 export function modelVector(samples: Float32Array, sr: number): number[] | null {
-  return extractModelFeatures(samples, sr)
+  return extractContextFeatures(samples, sr)
 }
 
 export function describeProbs(probs: number[] | null): string {

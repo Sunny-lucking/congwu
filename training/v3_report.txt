@@ -1,0 +1,21 @@
+样本 440 | 特征 95 | 猫 21 | 分布 [127, 92, 221]
+重复分组5折(20 seeds): acc=0.5943±0.0108 bacc=0.5462±0.0038 f1=0.5429±0.0044
+GroupKFold(5) 单次: acc=0.5818 bacc=0.5341 f1=0.5313
+LOSO: acc=0.5886 bacc=0.5472 f1=0.5433
+LOSO 混淆矩阵（行真实/列预测 brushing, feeding, isolation）:
+[[ 72  29  26]
+ [ 42  36  14]
+ [ 36  34 151]]
+              precision    recall  f1-score   support
+
+    brushing      0.480     0.567     0.520       127
+     feeding      0.364     0.391     0.377        92
+   isolation      0.791     0.683     0.733       221
+
+    accuracy                          0.589       440
+   macro avg      0.545     0.547     0.543       440
+weighted avg      0.612     0.589     0.597       440
+
+导出树回放校验: argmax 不一致 0/440，概率最大差 0.0333
+已导出 D:\study\congwu\meow-translator-vue\src\model.json 274 KB
+已写入 v3_full_predictions.json

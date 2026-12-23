@@ -1,0 +1,1202 @@
+[
+ {
+  "source": "kaggle__Angry__car_extcoll0156",
+  "file": "car_extcoll0156.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 4.21,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Angry__car_extcoll0162",
+  "file": "car_extcoll0162.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 6.01,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Angry__car_extcoll0169",
+  "file": "car_extcoll0169.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 3.42,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Angry__car_extcoll0171",
+  "file": "car_extcoll0171.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 2.93,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Angry__car_extcoll0172",
+  "file": "car_extcoll0172.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 3.94,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Angry__car_extcoll0174",
+  "file": "car_extcoll0174.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 3.94,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Angry__car_extcoll0175",
+  "file": "car_extcoll0175.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 4.41,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Angry__car_extcoll0177",
+  "file": "car_extcoll0177.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 7.03,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Angry__car_extcoll0191",
+  "file": "car_extcoll0191.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 5.33,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Angry__car_extcoll0212",
+  "file": "car_extcoll0212.mp3",
+  "label": "Angry",
+  "sr": 44100,
+  "dur": 5.51,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0168",
+  "file": "car_extcoll0168.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 2.93,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0180",
+  "file": "car_extcoll0180.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 5.17,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0181",
+  "file": "car_extcoll0181.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 8.49,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0235",
+  "file": "car_extcoll0235.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 2.98,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0236",
+  "file": "car_extcoll0236.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 3.29,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0251",
+  "file": "car_extcoll0251.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 1.36,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0255",
+  "file": "car_extcoll0255.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 1.12,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0259",
+  "file": "car_extcoll0259.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 1.2,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0263",
+  "file": "car_extcoll0263.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 1.18,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Defense__car_extcoll0265",
+  "file": "car_extcoll0265.mp3",
+  "label": "Defense",
+  "sr": 44100,
+  "dur": 1.04,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0160",
+  "file": "car_extcoll0160.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 2.56,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0207",
+  "file": "car_extcoll0207.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 3.24,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0208",
+  "file": "car_extcoll0208.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 3.6,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0218",
+  "file": "car_extcoll0218.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 3.34,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0222",
+  "file": "car_extcoll0222.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 2.01,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0224",
+  "file": "car_extcoll0224.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 2.74,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0232",
+  "file": "car_extcoll0232.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 4.88,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0233",
+  "file": "car_extcoll0233.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 5.88,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0234",
+  "file": "car_extcoll0234.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 3.76,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Fighting__car_extcoll0239",
+  "file": "car_extcoll0239.mp3",
+  "label": "Fighting",
+  "sr": 44100,
+  "dur": 3.81,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_20",
+  "file": "cat_20.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 1.74,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_24",
+  "file": "cat_24.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 3.17,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_52",
+  "file": "cat_52.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 2.55,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_53",
+  "file": "cat_53.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 1.16,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_54",
+  "file": "cat_54.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 1.06,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_67",
+  "file": "cat_67.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 0.95,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_68",
+  "file": "cat_68.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 2.31,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_75",
+  "file": "cat_75.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 3.12,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_76",
+  "file": "cat_76.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 1.92,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Happy__cat_85",
+  "file": "cat_85.mp3",
+  "label": "Happy",
+  "sr": 44100,
+  "dur": 1.06,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__car_extcoll0326",
+  "file": "car_extcoll0326.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 2.9,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__car_extcoll0327",
+  "file": "car_extcoll0327.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 4.62,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__car_extcoll0328",
+  "file": "car_extcoll0328.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 1.62,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__car_extcoll0329",
+  "file": "car_extcoll0329.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 2.48,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__car_extcoll0330",
+  "file": "car_extcoll0330.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 3.47,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__car_extcoll0331",
+  "file": "car_extcoll0331.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 2.72,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__car_extcoll0332",
+  "file": "car_extcoll0332.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 2.85,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__Cat_trilling0111",
+  "file": "Cat_trilling0111.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 3.97,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__Cat_trilling0112",
+  "file": "Cat_trilling0112.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 4.21,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__HuntingMind__Cat_trilling0113",
+  "file": "Cat_trilling0113.mp3",
+  "label": "HuntingMind",
+  "sr": 44100,
+  "dur": 2.64,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64304",
+  "file": "cat_youtube64304.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 4.91,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64306",
+  "file": "cat_youtube64306.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 4.7,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64307",
+  "file": "cat_youtube64307.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 7.26,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64309",
+  "file": "cat_youtube64309.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 5.15,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64310",
+  "file": "cat_youtube64310.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 4.55,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64311",
+  "file": "cat_youtube64311.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 5.15,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64312",
+  "file": "cat_youtube64312.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 4.62,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64313",
+  "file": "cat_youtube64313.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 4.21,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64314",
+  "file": "cat_youtube64314.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 5.96,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Mating__cat_youtube64315",
+  "file": "cat_youtube64315.mp3",
+  "label": "Mating",
+  "sr": 44100,
+  "dur": 5.88,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll0136",
+  "file": "cat_coll0136.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 2.77,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll0137",
+  "file": "cat_coll0137.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 4.86,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll0140",
+  "file": "cat_coll0140.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 2.74,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll0141",
+  "file": "cat_coll0141.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 3.0,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll0142",
+  "file": "cat_coll0142.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 2.19,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll01813",
+  "file": "cat_coll01813.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 1.85,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll0183",
+  "file": "cat_coll0183.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 2.74,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll0184",
+  "file": "cat_coll0184.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 2.95,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll0185",
+  "file": "cat_coll0185.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 3.92,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__MotherCall__cat_coll0186",
+  "file": "cat_coll0186.mp3",
+  "label": "MotherCall",
+  "sr": 44100,
+  "dur": 3.19,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0146",
+  "file": "car_extcoll0146.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 2.64,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0147",
+  "file": "car_extcoll0147.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 1.62,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0148",
+  "file": "car_extcoll0148.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 2.17,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0163",
+  "file": "car_extcoll0163.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 3.55,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0187",
+  "file": "car_extcoll0187.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 4.47,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0188",
+  "file": "car_extcoll0188.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 1.59,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0223",
+  "file": "car_extcoll0223.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 5.12,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0229",
+  "file": "car_extcoll0229.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 4.31,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0247",
+  "file": "car_extcoll0247.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 2.09,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Paining__car_extcoll0336",
+  "file": "car_extcoll0336.mp3",
+  "label": "Paining",
+  "sr": 44100,
+  "dur": 1.85,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0106",
+  "file": "cat_coll0106.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 3.66,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0107",
+  "file": "cat_coll0107.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 3.55,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0108",
+  "file": "cat_coll0108.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 2.77,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0109",
+  "file": "cat_coll0109.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 3.55,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0110",
+  "file": "cat_coll0110.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 3.79,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0115",
+  "file": "cat_coll0115.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 4.73,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0116",
+  "file": "cat_coll0116.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 3.08,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0117",
+  "file": "cat_coll0117.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 3.6,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0118",
+  "file": "cat_coll0118.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 3.63,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Resting__cat_coll0124",
+  "file": "cat_coll0124.mp3",
+  "label": "Resting",
+  "sr": 44100,
+  "dur": 7.34,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0167",
+  "file": "car_extcoll0167.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 5.17,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0178",
+  "file": "car_extcoll0178.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 2.27,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0182",
+  "file": "car_extcoll0182.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 2.93,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0185",
+  "file": "car_extcoll0185.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 4.31,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0186",
+  "file": "car_extcoll0186.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 4.15,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0213",
+  "file": "car_extcoll0213.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 5.43,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0238",
+  "file": "car_extcoll0238.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 6.35,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0239",
+  "file": "car_extcoll0239.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 5.77,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0242",
+  "file": "car_extcoll0242.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 4.21,
+  "src": "kaggle"
+ },
+ {
+  "source": "kaggle__Warning__car_extcoll0243",
+  "file": "car_extcoll0243.mp3",
+  "label": "Warning",
+  "sr": 44100,
+  "dur": 2.43,
+  "src": "kaggle"
+ },
+ {
+  "source": "dyn__fighting__car_extcoll0101",
+  "file": "car_extcoll0101",
+  "label": "fighting",
+  "sr": 44100,
+  "dur": 2.77,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__fighting__car_extcoll0102",
+  "file": "car_extcoll0102",
+  "label": "fighting",
+  "sr": 44100,
+  "dur": 2.06,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__angry__car_extcoll0103",
+  "file": "car_extcoll0103",
+  "label": "angry",
+  "sr": 44100,
+  "dur": 3.08,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__angry__car_extcoll0104",
+  "file": "car_extcoll0104",
+  "label": "angry",
+  "sr": 44100,
+  "dur": 3.37,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__angry__car_extcoll0117",
+  "file": "car_extcoll0117",
+  "label": "angry",
+  "sr": 44100,
+  "dur": 4.94,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__angry__car_extcoll0128",
+  "file": "car_extcoll0128",
+  "label": "angry",
+  "sr": 44100,
+  "dur": 3.37,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__fighting__car_extcoll0136",
+  "file": "car_extcoll0136",
+  "label": "fighting",
+  "sr": 44100,
+  "dur": 2.53,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__fighting__car_extcoll0142",
+  "file": "car_extcoll0142",
+  "label": "fighting",
+  "sr": 44100,
+  "dur": 1.23,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__fighting__car_extcoll0143",
+  "file": "car_extcoll0143",
+  "label": "fighting",
+  "sr": 44100,
+  "dur": 1.31,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__paining__car_extcoll0146",
+  "file": "car_extcoll0146",
+  "label": "paining",
+  "sr": 44100,
+  "dur": 2.64,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__paining__car_extcoll0147",
+  "file": "car_extcoll0147",
+  "label": "paining",
+  "sr": 44100,
+  "dur": 1.62,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__paining__car_extcoll0148",
+  "file": "car_extcoll0148",
+  "label": "paining",
+  "sr": 44100,
+  "dur": 2.17,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__angry__car_extcoll0149",
+  "file": "car_extcoll0149",
+  "label": "angry",
+  "sr": 44100,
+  "dur": 3.06,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mating__car_extcoll0154",
+  "file": "car_extcoll0154",
+  "label": "mating",
+  "sr": 44100,
+  "dur": 5.54,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__defense__car_extcoll0159",
+  "file": "car_extcoll0159",
+  "label": "defense",
+  "sr": 44100,
+  "dur": 3.4,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__defense__car_extcoll0161",
+  "file": "car_extcoll0161",
+  "label": "defense",
+  "sr": 44100,
+  "dur": 1.67,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__paining__car_extcoll0163",
+  "file": "car_extcoll0163",
+  "label": "paining",
+  "sr": 44100,
+  "dur": 3.55,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__defense__car_extcoll0164",
+  "file": "car_extcoll0164",
+  "label": "defense",
+  "sr": 44100,
+  "dur": 2.74,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__defense__car_extcoll0165",
+  "file": "car_extcoll0165",
+  "label": "defense",
+  "sr": 44100,
+  "dur": 3.53,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__defense__car_extcoll0166",
+  "file": "car_extcoll0166",
+  "label": "defense",
+  "sr": 44100,
+  "dur": 2.14,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__warning__car_extcoll0167",
+  "file": "car_extcoll0167",
+  "label": "warning",
+  "sr": 44100,
+  "dur": 5.17,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__warning__car_extcoll0178",
+  "file": "car_extcoll0178",
+  "label": "warning",
+  "sr": 44100,
+  "dur": 2.27,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__warning__car_extcoll0182",
+  "file": "car_extcoll0182",
+  "label": "warning",
+  "sr": 44100,
+  "dur": 2.93,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__warning__car_extcoll0185",
+  "file": "car_extcoll0185",
+  "label": "warning",
+  "sr": 44100,
+  "dur": 4.31,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__warning__car_extcoll0186",
+  "file": "car_extcoll0186",
+  "label": "warning",
+  "sr": 44100,
+  "dur": 4.15,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__paining__car_extcoll0187",
+  "file": "car_extcoll0187",
+  "label": "paining",
+  "sr": 44100,
+  "dur": 4.47,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__hunting__car_extcoll0326",
+  "file": "car_extcoll0326",
+  "label": "hunting",
+  "sr": 44100,
+  "dur": 2.9,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__hunting__car_extcoll0327",
+  "file": "car_extcoll0327",
+  "label": "hunting",
+  "sr": 44100,
+  "dur": 4.62,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__hunting__car_extcoll0328",
+  "file": "car_extcoll0328",
+  "label": "hunting",
+  "sr": 44100,
+  "dur": 1.62,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__hunting__car_extcoll0329",
+  "file": "car_extcoll0329",
+  "label": "hunting",
+  "sr": 44100,
+  "dur": 2.48,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__hunting__car_extcoll0330",
+  "file": "car_extcoll0330",
+  "label": "hunting",
+  "sr": 44100,
+  "dur": 3.47,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__happy__cat_15",
+  "file": "cat_15",
+  "label": "happy",
+  "sr": 44100,
+  "dur": 2.91,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__happy__cat_18",
+  "file": "cat_18",
+  "label": "happy",
+  "sr": 44100,
+  "dur": 1.29,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__happy__cat_4",
+  "file": "cat_4",
+  "label": "happy",
+  "sr": 44100,
+  "dur": 1.58,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__happy__cat_8",
+  "file": "cat_8",
+  "label": "happy",
+  "sr": 44100,
+  "dur": 1.45,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__happy__cat_9",
+  "file": "cat_9",
+  "label": "happy",
+  "sr": 44100,
+  "dur": 0.95,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__resting__cat_coll0106",
+  "file": "cat_coll0106",
+  "label": "resting",
+  "sr": 44100,
+  "dur": 3.66,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__resting__cat_coll0107",
+  "file": "cat_coll0107",
+  "label": "resting",
+  "sr": 44100,
+  "dur": 3.55,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__resting__cat_coll0108",
+  "file": "cat_coll0108",
+  "label": "resting",
+  "sr": 44100,
+  "dur": 2.77,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__resting__cat_coll0109",
+  "file": "cat_coll0109",
+  "label": "resting",
+  "sr": 44100,
+  "dur": 3.55,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__resting__cat_coll0110",
+  "file": "cat_coll0110",
+  "label": "resting",
+  "sr": 44100,
+  "dur": 3.79,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mother_call__cat_coll0125",
+  "file": "cat_coll0125",
+  "label": "mother call",
+  "sr": 44100,
+  "dur": 3.5,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mother_call__cat_coll0136",
+  "file": "cat_coll0136",
+  "label": "mother call",
+  "sr": 44100,
+  "dur": 2.77,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mother_call__cat_coll0137",
+  "file": "cat_coll0137",
+  "label": "mother call",
+  "sr": 44100,
+  "dur": 4.86,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mother_call__cat_coll0140",
+  "file": "cat_coll0140",
+  "label": "mother call",
+  "sr": 44100,
+  "dur": 2.74,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mother_call__cat_coll0141",
+  "file": "cat_coll0141",
+  "label": "mother call",
+  "sr": 44100,
+  "dur": 3.0,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mating__cat_youtube64302",
+  "file": "cat_youtube64302",
+  "label": "mating",
+  "sr": 44100,
+  "dur": 6.24,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mating__cat_youtube64303",
+  "file": "cat_youtube64303",
+  "label": "mating",
+  "sr": 44100,
+  "dur": 5.3,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mating__cat_youtube64304",
+  "file": "cat_youtube64304",
+  "label": "mating",
+  "sr": 44100,
+  "dur": 4.91,
+  "src": "dyn"
+ },
+ {
+  "source": "dyn__mating__cat_youtube64307",
+  "file": "cat_youtube64307",
+  "label": "mating",
+  "sr": 44100,
+  "dur": 7.26,
+  "src": "dyn"
+ }
+]

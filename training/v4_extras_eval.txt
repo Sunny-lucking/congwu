@@ -1,0 +1,37 @@
+=== A. 仅原 440 条（v3 复现）
+rep20: acc=0.5943±0.0108 bacc=0.5462±0.0038 f1=0.5429±0.0044
+GKF5 : acc=0.5818 bacc=0.5341 f1=0.5313
+LOSO : acc=0.5886 bacc=0.5472 f1=0.5433 | majority=0.5023
+
+=== B. 440 + extras 151 = 591 条；分布 [147, 107, 337]
+多数类基线 acc=0.5702
+rep20: acc=0.6206±0.0058 bacc=0.5593±0.0115 f1=0.5527±0.0109
+GKF5 : acc=0.5956 bacc=0.5223 f1=0.5163
+LOSO : acc=0.5804 bacc=0.5117 f1=0.5051
+LOSO 混淆矩阵:
+ [[ 65  47  35]
+ [ 44  42  21]
+ [ 51  50 236]]
+              precision    recall  f1-score   support
+
+    brushing      0.406     0.442     0.423       147
+     feeding      0.302     0.393     0.341       107
+   isolation      0.808     0.700     0.750       337
+
+    accuracy                          0.580       591
+   macro avg      0.506     0.512     0.505       591
+weighted avg      0.617     0.580     0.595       591
+
+
+=== C. 仅用 440 条训练 -> 预测 151 条新切分片段（同猫、新录音）
+extras acc=0.9801 bacc=0.9914 f1=0.9690
+[[ 20   0   0]
+ [  0  15   0]
+ [  2   1 113]]
+  brushing  n= 20 recall=1.000
+  feeding   n= 15 recall=1.000
+  isolation n=116 recall=0.974
+  平均最大概率 0.689 | 对了 0.695 错了 0.439
+
+=== D. 仅用 440 训练的模型，对 extras 里的 brushing/feeding/isolation 预测分布
+pred: [22, 16, 113] true: [20, 15, 116]
