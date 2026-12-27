@@ -33,6 +33,13 @@
   --green: #16a34a;
   --red: #e01f3f;
 
+  /* 公共头部（@peigexing/auth-kit）读取的语义变量，对齐培歌行设计系统 */
+  --brand: var(--coral);
+  --brand-soft: rgba(255, 43, 78, 0.08);
+  --bg-3: var(--paper-deep);
+  --ink-3: var(--muted);
+  --header-h: 60px;
+
   --shadow-sm: 0 1px 2px rgba(20, 20, 30, 0.05);
   --shadow: 0 1px 2px rgba(20, 20, 30, 0.04), 0 1px 3px rgba(20, 20, 30, 0.03);
   --shadow-lg: 0 8px 24px rgba(20, 20, 30, 0.08), 0 2px 6px rgba(20, 20, 30, 0.04);
@@ -82,77 +89,8 @@ button { font-family: inherit; color: inherit; }
 ::selection { color: var(--coral-deep); background: var(--coral-soft); }
 :focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
 
-/* ---------------------------------------------------------- header */
-
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 40;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  max-width: 560px;
-  min-height: 62px;
-  margin: 0 auto;
-  padding: calc(8px + var(--safe-top)) 20px 8px;
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--line);
-}
-
-.pbrand {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-  color: inherit;
-  text-decoration: none;
-}
-
-.pbrand__mark {
-  display: grid;
-  place-items: center;
-  flex: none;
-  color: #fff;
-  font-family: var(--font-display);
-  font-weight: 700;
-  line-height: 1;
-  background: var(--coral);
-  box-shadow: 0 4px 12px rgba(255, 43, 78, 0.28);
-}
-
-.pbrand__body { display: grid; min-width: 0; line-height: 1.15; }
-
-.pbrand__word {
-  font-family: var(--font-display);
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-  white-space: nowrap;
-}
-
-.pbrand__sub {
-  margin-top: 2px;
-  font-family: var(--font-mono);
-  font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: var(--muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.pbrand--md .pbrand__mark {
-  width: 30px;
-  height: 30px;
-  border-radius: 9px;
-  font-size: 17px;
-}
-.pbrand--md .pbrand__word { font-size: 17px; }
-.pbrand--md .pbrand__sub { max-width: 210px; }
+/* 头部使用 @peigexing/auth-kit 公共组件（.px-header，与记账 App / 小账本同款）。
+   这里只保留本站放在 actions 插槽里的状态胶囊。 */
 
 .header-note {
   display: inline-flex;
@@ -1144,12 +1082,12 @@ body.is-recording .status-dot {
   main { box-shadow: 0 8px 40px rgba(20, 20, 30, 0.08); }
 }
 
+@media (max-width: 720px) {
+  /* 小屏头部只保留公共组件的品牌 / 任意门 / 登录，避免状态胶囊挤占空间 */
+  .header-note { display: none; }
+}
+
 @media (max-width: 400px) {
-  .site-header { padding-left: 16px; padding-right: 16px; }
-  .pbrand--md .pbrand__mark { width: 26px; height: 26px; border-radius: 8px; font-size: 14px; }
-  .pbrand--md .pbrand__word { font-size: 14px; }
-  .pbrand--md .pbrand__sub { max-width: 118px; font-size: 8px; }
-  .header-note { font-size: 10px; padding: 5px 8px; }
   .dict-grid { grid-template-columns: 1fr; }
   .meters { grid-template-columns: 1fr; }
 }

@@ -11,7 +11,9 @@
     "preview": "vite preview --host 127.0.0.1"
   },
   "dependencies": {
-    "vue": "^3.5.13"
+    "vue": "^3.5.13",
+    "@peigexing/auth-kit": "file:../../shared-auth",
+    "pinia": "^2.3.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.1",

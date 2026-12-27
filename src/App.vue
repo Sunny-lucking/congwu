@@ -1,5 +1,21 @@
 <script setup lang="ts">
+import { onMounted } from 'vue'
+import { AppHeader, LoginSheet, useAuthStore } from '@peigexing/auth-kit/vue'
 import { useMeowTranslator } from './composables/useMeowTranslator'
+
+// 公共头部（与记账 App / 小账本同款）：品牌 + 任意门 + 登录头像
+const brand = {
+  mark: '行',
+  name: '培歌行',
+  sub: '喵语翻译官 · MEOW INTERPRETER',
+  to: '.',
+  ariaLabel: '培歌行 · 喵语翻译官',
+}
+
+const auth = useAuthStore()
+onMounted(() => {
+  void auth.refresh()
+})
 
 const {
   ui,
@@ -58,19 +74,14 @@ const {
 </script>
 
 <template>
-  <header class="site-header">
-    <div class="pbrand pbrand--md" aria-label="培歌行 · 喵语翻译官">
-      <span class="pbrand__mark" aria-hidden="true">行</span>
-      <span class="pbrand__body">
-        <span class="pbrand__word">培歌行</span>
-        <span class="pbrand__sub">喵语翻译官 · MEOW INTERPRETER</span>
+  <AppHeader :brand="brand" me-to="/me" me-external>
+    <template #actions>
+      <span class="header-note">
+        <span class="dot" aria-hidden="true"></span>
+        本地分析 · 录音不上传
       </span>
-    </div>
-    <div class="header-note">
-      <span class="dot" aria-hidden="true"></span>
-      本地分析 · 录音不上传
-    </div>
-  </header>
+    </template>
+  </AppHeader>
 
   <main>
     <section class="hero" aria-label="应用介绍">
@@ -467,6 +478,7 @@ const {
     role="status"
     aria-live="polite"
   >{{ toastText }}</div>
+  <LoginSheet />
   <audio
     ref="audioRef"
     preload="auto"
